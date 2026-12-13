@@ -16,6 +16,7 @@ env/
 
 # Generated analysis output
 /cache_analysis_report.txt
+/matrix/pinatrace.out
 
 # Downloaded third-party Intel Pin toolkit
 /pin-external-*/
